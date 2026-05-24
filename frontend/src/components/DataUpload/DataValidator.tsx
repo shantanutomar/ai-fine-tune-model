@@ -1,5 +1,5 @@
 import { ValidationResponse } from '@/types/openai.types'
-import { CheckCircle2, XCircle, AlertTriangle, Loader2 } from 'lucide-react'
+import { CheckCircle2, XCircle, Loader2 } from 'lucide-react'
 
 interface DataValidatorProps {
   validationResult: ValidationResponse | null

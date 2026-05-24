@@ -1,4 +1,4 @@
-import { Copy, Trash2, ExternalLink } from 'lucide-react'
+import { Copy, Trash2 } from 'lucide-react'
 import { toast } from 'sonner'
 
 interface ModelCardProps {

@@ -12,7 +12,6 @@ export default function FileUploader() {
   const [data, setData] = useState('')
   const [filename, setFilename] = useState('')
   const [validationResult, setValidationResult] = useState<ValidationResponse | null>(null)
-  const [jsonlData, setJsonlData] = useState('')
   const [uploadedFileId, setUploadedFileId] = useState('')
 
   const { getRootProps, getInputProps, isDragActive } = useDropzone({
@@ -51,7 +50,6 @@ export default function FileUploader() {
   const convertMutation = useMutation({
     mutationFn: convertToJsonl,
     onSuccess: (result: any) => {
-      setJsonlData(result.jsonl_data)
       setData(result.jsonl_data)
       toast.success('Converted to JSONL format!')
     },
